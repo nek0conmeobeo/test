@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LastLife</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./faviconcat.jpg" />
+    <link rel="shortcut icon" href="./faviconcat.jpg" type="image/png" />
+    <link rel="apple-touch-icon" href="./faviconcat.jpg" />
+  </head>
+  <body>
+    <div class="main-wrapper">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="discord-card-container">
+            <div class="discord-header-wrapper">
+              <div class="discord-banner" id="discord-banner"></div>
+              <div class="discord-avatar-wrapper">
+                <img src="./deco.gif" class="avatar-decoration" alt="deco" />
+                <div class="avatar-border">
+                  <img id="discord-avatar" src="./nekoavt.jpg" alt="avt" />
+                </div>
+                <div class="status-icon-box" id="status-icon"></div>
+              </div>
+            </div>
+
+            <div class="discord-body-wrapper">
+              <div class="discord-name-box">
+                <div class="display-name" id="discord-displayname">
+                  LastLife ᶻ 𝗓 𐰁
+                </div>
+                <div class="username-row">
+                  <span class="username" id="discord-username">@_ak1ma</span>
+                  <span class="dot">•</span>
+                  <span class="pronouns-text">he/him</span>
+                </div>
+
+                <div class="poetry-and-counter-row">
+                  <div class="poetry-box">
+                    <p>Your first line of poetry here...</p>
+                    <p>Your second line of poetry here...</p>
+                    <p>Your third line of poetry here...</p>
+                  </div>
+
+                  <div class="moe-counter-wrapper">
+                    <div class="moe-text">Views</div>
+                    <img id="moe-img" alt="❤️" src="./xoaytron.png" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="bottom-split-container">
+                <div id="activity-section" class="discord-section">
+                  <h3 class="section-header">Playing</h3>
+                  <div class="activity-card" id="activity-card"></div>
+                </div>
+
+                <div id="favorite-games-section" class="discord-section">
+                  <h3 class="section-header">Favorite Games</h3>
+                  <div class="favorite-games-card">
+                    <img src="./g.jpg" alt="Game 1" />
+                    <img src="./osu.png" alt="Game 2" />
+                    <img src="./rb.png" alt="Game 3" />
+                  </div>
+                </div>
+
+                <div id="listening-section" class="discord-section">
+                  <h3 class="section-header">Listening to Spotify</h3>
+                  <div class="activity-card" id="listening-card"></div>
+                </div>
+
+                <div id="feedback-section" class="discord-section">
+                  <h3 class="section-header">Hi cutie</h3>
+                  <div class="feedback-card">
+                    <textarea
+                      id="secret-msg"
+                      placeholder="Send anything you want, I will read all"
+                    ></textarea>
+                    <button id="send-secret-btn" class="feedback-btn">
+                      Send
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <div class="card clock-card">
+              <img src="./clock.png" class="clock-bg-img" alt="Clock BG" />
+              <div class="clock-content">
+                <div class="time-display" id="clock">00:00</div>
+                <div class="date-display" id="date">LOADING...</div>
+              </div>
+            </div>
+
+            <div class="card bio-card">
+              <img
+                src="https://i.pinimg.com/originals/d3/63/d6/d363d683a7fee575c7431764bc83e094.gif"
+                class="card-bg-gif"
+                alt="GIF"
+              />
+              <div class="bio-content">
+                <div class="bio-header-widget">
+                  <i class="fas fa-terminal"></i> Introduce
+                </div>
+                <div class="bio-description">
+                  Hi Im LastLife - a guy enjoy wasting time on internet<br />
+                  I like reading and watching stuff<br />
+                  My favorite charater: Waguri, Violet, Frieren
+                </div>
+              </div>
+            </div>
+
+            <div class="card connect-card">
+              <h3>Connections</h3>
+              <div class="social-grid">
+                <a
+                  href="https://www.youtube.com/@frozenrapids01"
+                  class="social-btn"
+                  target="_blank"
+                  ><i class="fab fa-youtube" style="color: #ff0000"></i>
+                  YOUTUBE</a
+                >
+                <a
+                  href="https://github.com/comeobeo"
+                  class="social-btn"
+                  target="_blank"
+                  ><i class="fab fa-github" style="color: #ffffff"></i>
+                  GITHUB</a
+                >
+                <a
+                  href="https://open.spotify.com/user/31ldmbnex3jygmjfq7lb2imxm5qe"
+                  class="social-btn"
+                  target="_blank"
+                  ><i class="fa-brands fa-spotify" style="color: #1db954"></i>
+                  SPOTIFY</a
+                >
+                <a
+                  href="https://steamcommunity.com/profiles/7656119875030233"
+                  class="social-btn"
+                  target="_blank"
+                  ><i class="fab fa-steam" style="color: #45a8ffba"></i>
+                  STEAM</a
+                >
+              </div>
+            </div>
+
+            <div class="card skills-wrapper-card">
+              <h3>Learning</h3>
+              <div class="skills-grid">
+                <div class="skill-box">
+                  <div class="skill-top">
+                    <div class="skill-name">
+                      <i class="fab fa-html5" style="color: #e34f26"></i> HTML
+                    </div>
+                    <span class="percent-text">90%</span>
+                  </div>
+                  <div class="progress-bg">
+                    <div
+                      class="progress-fill"
+                      style="width: 90%; background: #e34f26"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-box">
+                  <div class="skill-top">
+                    <div class="skill-name">
+                      <i class="fab fa-css3-alt" style="color: #4c65ca"></i> CSS
+                    </div>
+                    <span class="percent-text">80%</span>
+                  </div>
+                  <div class="progress-bg">
+                    <div
+                      class="progress-fill"
+                      style="width: 80%; background: #264de4"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-box">
+                  <div class="skill-top">
+                    <div class="skill-name">
+                      <i class="fab fa-js" style="color: #f7df1e"></i>
+                      Javascript
+                    </div>
+                    <span class="percent-text">60%</span>
+                  </div>
+                  <div class="progress-bg">
+                    <div
+                      class="progress-fill"
+                      style="width: 60%; background: #f7df1e"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-box">
+                  <div class="skill-top">
+                    <div class="skill-name">
+                      <i class="fab fa-python" style="color: #3776ab"></i>
+                      Python
+                    </div>
+                    <span class="percent-text">50%</span>
+                  </div>
+                  <div class="progress-bg">
+                    <div
+                      class="progress-fill"
+                      style="width: 50%; background: #3776ab"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">© 2026 LastLife</div>
+    </div>
+
+    <div class="overlay-container">
+      <img src="./shark.gif" class="float-img pos-q1" alt="mmb" />
+      <img src="./hd.png" class="float-img pos-q3" alt="mmb" />
+      <img src="./hd1.png" class="float-img pos-q4" alt="mmb" />
+    </div>
+
+    <canvas id="pinkSnowCanvas"></canvas>
+    <script src="hieuung.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+      async function loadMoeCounter() {
+        const img = document.getElementById("moe-img");
+        const counterUrl =
+          "https://count.getloli.com/get/@lastlife-profile-new-id?theme=rule34&padding=0&offset=0&darkmode=0";
+        const storageKey = "moe_counter_image_v9_final";
+        const timeKey = "moe_counter_timestamp_v9_final";
+        const cooldownTime = 24 * 60 * 60 * 1000;
+        const cachedImage = localStorage.getItem(storageKey);
+        const lastTime = localStorage.getItem(timeKey);
+        const now = new Date().getTime();
+
+        if (
+          cachedImage &&
+          lastTime &&
+          now - parseInt(lastTime) < cooldownTime
+        ) {
+          img.src = cachedImage;
+        } else {
+          try {
+            const response = await fetch(counterUrl);
+            if (response.ok) {
+              const blob = await response.blob();
+              const reader = new FileReader();
+              reader.onloadend = function () {
+                const base64data = reader.result;
+                img.src = base64data;
+                localStorage.setItem(storageKey, base64data);
+                localStorage.setItem(timeKey, now.toString());
+              };
+              reader.readAsDataURL(blob);
+            }
+          } catch (error) {
+            console.error(error);
+          }
+        }
+      }
+      document.addEventListener("DOMContentLoaded", loadMoeCounter);
+    </script>
+  </body>
+</html>
